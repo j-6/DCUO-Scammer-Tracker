@@ -15,7 +15,7 @@ npm install discord.js dotenv axios psn-api better-sqlite3 cheerio
 ## How to Get a Census API Key
 
 1. Go to the [Daybreak Census Dev Signup](https://census.daybreakgames.com/#devSignup).
-2. Click on **SIGN UP FOR SERVICE ID**. <br>  <img src="./img/censusSingup.png.png" alt="Name Tracked" width="300">
+2. Click on **SIGN UP FOR SERVICE ID**. <br>  <img src="./img/censusSingup.png" alt="Name Tracked" width="300">
 3. Follow the steps and wait for their email.
 
 # Discord setup
