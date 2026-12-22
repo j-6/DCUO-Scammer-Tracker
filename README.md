@@ -1,7 +1,7 @@
 ## Dependencies
 
 ```bash
-npm install discord.js dotenv axios psn-api better-sqlite3 cheerio
+npm install discord.js axios better-sqlite3 dotenv psn-api
 ```
 
 
