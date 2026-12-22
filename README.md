@@ -52,7 +52,7 @@ If any of you are wondering how it even happened: I was trying to swap my name a
 <img src="./img/namedTracked.png" alt="Name Tracked" width="600">
 
 
-I don't care if anyone gets fucked over, gets scammed, or whatever happens after this. I've never scammed or done any wrong to anyone in this community—friendly banter and such, yes, we all do it. But some of you are just pathetic, so now I guess get bent. To all the people who have known me, you should know better and should've asked. Most of you laughed it off because you were fiending to get your grimy little hands on my name. I claimed it fair and square: I woke up at 6 and just pressed X until it let me claim it. Fair game, right?
+I don't care if anyone gets fucked over, gets scammed, or whatever happens after this. I've never scammed or done any wrong to anyone in this community friendly banter and such, yes, we all do it. But some of you are just pathetic, so now I guess get bent. To all the people who have known me, you should know better and should've asked. Most of you laughed it off because you were fiending to get your grimy little hands on my name. I claimed it fair and square: I woke up at 6 and just pressed X until it let me claim it. Fair game, right?
 No, I did not scam you, Ruben I simply pressed X. Eat a dick. I know that's not your real Discord account and you are hiding your real one. Deleting messages won't help you either, buddy. Out of the many people who DM'd you, 5 were me trying to get a straight answer and never did.
 
 ```
