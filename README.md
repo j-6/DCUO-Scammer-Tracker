@@ -8,9 +8,9 @@ npm install discord.js dotenv axios psn-api better-sqlite3 cheerio
 # PSN Tracking setup
 
 1. Use an alt PSN Account
-2. Login
-3. Go to link
-4. Put the key in your .env
+2. Login to : [PSN Login](https://www.playstation.com/en-us/)
+3. Then Go to : [PSN NPSSO key]( https://ca.account.sony.com/api/v1/ssocookie)
+4. Copy the 64 character string inside the quotation marks. Put the key in your .env
 
 ## How to Get a Census API Key
 
