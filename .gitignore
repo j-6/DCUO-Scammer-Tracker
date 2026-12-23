@@ -1,5 +1,10 @@
 # Keys
 *.env
 
+# packages 
+*node_modules/
+*package.json
+*package-lock.json
+
 # temp ignore
-index.js
+*src/
