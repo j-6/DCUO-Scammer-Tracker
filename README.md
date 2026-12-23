@@ -1,9 +1,11 @@
 ## Dependencies
+```bash
+npm init -y
+```
 
 ```bash
 npm install discord.js axios better-sqlite3 dotenv psn-api
 ```
-
 
 # PSN Tracking setup
 
